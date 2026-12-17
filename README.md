@@ -2,11 +2,11 @@
 
 A storybook talk about asking better questions, made for design peers (about 25 minutes).
 
-A town's bread has stopped arriving fresh. A designer walks the chain from farm to mill to bakery to market, and on the way she learns three things about questions:
+A town's bread sales started slipping. A designer walks the chain from farm to market, and on the way she learns three key principles about design and asking better questions:
 
 - **Curiosity:** ask to draw people out, not to steer them.
 - **Vulnerability:** go first, and trust follows.
-- **Conviction:** under pressure, keep the question open.
+- **Conviction:** under pressure, hold your ground and keep the question open.
 
 An original rapping co-host, the Bread Boss, drops a verse at each turn.
 
